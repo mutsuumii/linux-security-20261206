@@ -1,0 +1,509 @@
+{
+  "source_repo": "torvalds/linux",
+  "source_url": "https://github.com/torvalds/linux",
+  "audit_date": "2026-12-06T08:24:23.409783",
+  "scanner_version": "1.3.0",
+  "findings_count": 62,
+  "severity_breakdown": {
+    "CRITICAL": 9,
+    "HIGH": 53
+  },
+  "findings": [
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "drivers/net/ethernet/chelsio/cxgb4/l2t.c",
+      "line": 706
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/chelsio/cxgb4/l2t.c",
+      "line": 389
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/chelsio/cxgb4/l2t.c",
+      "line": 596
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/gpu/drm/amd/display/dc/dce/dce_audio.c",
+      "line": 1229
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/gpu/drm/gma500/oaktrail_lvds_i2c.c",
+      "line": 164
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/usb/cdns3/cdnsp-pci.c",
+      "line": 192
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/usb/cdns3/cdnsp-pci.c",
+      "line": 215
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 781
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 293
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 399
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 407
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 408
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 431
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 433
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 563
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 580
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 603
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 613
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 614
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 628
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 662
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 727
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 736
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 737
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 749
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 751
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 866
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/amd/pds_core/fw.c",
+      "line": 874
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/hid/hid-goodix-spi.c",
+      "line": 257
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "drivers/hid/hid-goodix-spi.c",
+      "line": 699
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "drivers/gpu/drm/amd/amdgpu/gfx_v12_0.c",
+      "line": 1007
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "drivers/gpu/drm/amd/amdgpu/gfx_v12_0.c",
+      "line": 1038
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "drivers/gpu/drm/amd/amdgpu/gfx_v12_0.c",
+      "line": 1007
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "drivers/gpu/drm/amd/amdgpu/gfx_v12_0.c",
+      "line": 1038
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/gpu/drm/amd/amdgpu/gfx_v12_0.c",
+      "line": 537
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/tap.c",
+      "line": 1227
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/gpu/drm/vmwgfx/vmwgfx_ldu.c",
+      "line": 67
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/gpu/drm/vmwgfx/vmwgfx_ldu.c",
+      "line": 537
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "drivers/i2c/busses/i2c-img-scb.c",
+      "line": 1375
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/spi/spi-mtk-snfi.c",
+      "line": 743
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "drivers/spi/spi-mtk-snfi.c",
+      "line": 333
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/gpu/drm/drm_gem_shmem_helper.c",
+      "line": 138
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/gpu/drm/drm_gem_shmem_helper.c",
+      "line": 228
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/gpu/drm/drm_gem_shmem_helper.c",
+      "line": 867
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "drivers/accessibility/speakup/varhandlers.c",
+      "line": 246
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "drivers/accessibility/speakup/varhandlers.c",
+      "line": 248
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/gpu/drm/nouveau/nvkm/subdev/gsp/rm/nvdec.c",
+      "line": 27
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/scsi/snic/vnic_dev.c",
+      "line": 411
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/scsi/snic/vnic_dev.c",
+      "line": 427
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/scsi/snic/vnic_dev.c",
+      "line": 694
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/wwan/iosm/iosm_ipc_imem.c",
+      "line": 993
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/wwan/iosm/iosm_ipc_imem.c",
+      "line": 1030
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/wwan/iosm/iosm_ipc_imem.c",
+      "line": 1180
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/wwan/iosm/iosm_ipc_imem.c",
+      "line": 1435
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/mscc/ocelot.c",
+      "line": 600
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/mscc/ocelot.c",
+      "line": 693
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/mscc/ocelot.c",
+      "line": 727
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/mscc/ocelot.c",
+      "line": 1695
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/mscc/ocelot.c",
+      "line": 2067
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/mscc/ocelot.c",
+      "line": 2584
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/mscc/ocelot.c",
+      "line": 2614
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "drivers/net/ethernet/mscc/ocelot.c",
+      "line": 2920
+    }
+  ]
+}
